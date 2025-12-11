@@ -19,7 +19,7 @@ This code reproduces **Figure 1** of the paper, empirically validating the equiv
 
 The script generates a comparison between the discrete and continuous formulations in a grid-world navigation task with obstacles.
 
-![Comparison Result](fig_mdp_field_comparison.png)
+![Comparison Result](comparison.png)
 
 > **Figure 1:** Comparison between the discrete and continuous formulations.  
 > **(a)** Discrete discounted occupancy $d^\pi(s)$ computed via the Dual LP (Fixed-point iteration).  
